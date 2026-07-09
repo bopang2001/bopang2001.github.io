@@ -122,9 +122,9 @@ Research Experience
     <p>Semantic landmarks, coarse maps, and language-guided route reasoning for map-light robotic navigation.</p>
   </div>
   <div class="research-card">
-    <h3><a href="/portfolio/sparse-map-lidar-localization/">Semantic Sparse-Map Retrieval and Loop Closure Detection</a></h3>
+    <h3><a href="/portfolio/sparse-map-lidar-localization/">Sparse-Map LiDAR Place Recognition and Loop Closure</a></h3>
     <p class="research-card-meta">Zhejiang University, 2025 - 2026</p>
-    <p>LiDAR-based localization and loop closure under sparse, incomplete, and deployment-oriented map representations.</p>
+    <p>Deployment-oriented LiDAR place recognition with redesigned sparse-reference sampling, stricter keyframe selection, semantic-enhanced map representations, and retrieval evaluation under sparse and incomplete map observations.</p>
   </div>
   <div class="research-card">
     <h3><a href="/portfolio/trajectory-centric-3d-mot/">Trajectory-Centric 3D Multi-Object Tracking</a></h3>
