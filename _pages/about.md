@@ -2,7 +2,7 @@
 permalink: /
 title: "Bo Pang"
 author_profile: true
-description: "Bo Pang's academic homepage for 3D perception, LiDAR place recognition, sparse-map retrieval, 3D multi-object tracking, and autonomous navigation."
+description: "Bo Pang's academic homepage, focusing on robotics, embodied intelligence, 3D perception, spatial and physical understanding, and robot learning."
 redirect_from: 
   - /about/
   - /about.html
@@ -99,15 +99,17 @@ Publications
 {% endfor %}
 </ol>
 
+{% assign manuscripts = site.publications | where: "status_group", "manuscript" | sort: "publication_order" %}
+{% if manuscripts.size > 0 %}
 Manuscripts
 ======
 
 <ol class="bibliography">
-{% assign manuscripts = site.publications | where: "status_group", "manuscript" | sort: "publication_order" %}
 {% for post in manuscripts %}
   {% include publication-card.html post=post %}
 {% endfor %}
 </ol>
+{% endif %}
 
 Research Experience
 ======

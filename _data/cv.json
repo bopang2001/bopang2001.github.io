@@ -101,18 +101,18 @@
   "references": [],
   "publications": [
     {
+      "name": "PB-MOT++: Extending Pose-Aware Association to Trajectory-Centric Offline Optimization",
+      "publisher": "IEEE Transactions on Intelligent Transportation Systems (T-ITS), 2026.",
+      "releaseDate": "2026",
+      "website": "https://ieeexplore.ieee.org/document/11746151",
+      "summary": "Bo Pang, Yang Xu, Jiming Chen, and Liang Li. DOI: 10.1109/TITS.2026.3742450."
+    },
+    {
       "name": "PB-MOT: Pose-aware Association Boosted Online 3D Multi-Object Tracking",
       "publisher": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "releaseDate": "2025-10-19",
       "website": "https://ieeexplore.ieee.org/document/11247375/",
       "summary": "Accepted publication. DOI: 10.1109/IROS60139.2025.11247375."
-    },
-    {
-      "name": "PB-MOT++: Extending Pose-aware Association to Trajectory-Centric Offline Optimization",
-      "publisher": "Manuscript under review",
-      "releaseDate": "",
-      "website": "",
-      "summary": "Trajectory-centric offline optimization built on pose-aware association."
     },
     {
       "name": "Semantic-Aware Sparse-Map Retrieval for Robust LiDAR Localization",

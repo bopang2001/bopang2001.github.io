@@ -29,11 +29,11 @@ PB-MOT addresses online 3D MOT for robotic and autonomous driving platforms. The
 
 ## PB-MOT++: Offline Trajectory Refinement for 3D Multi-Object Tracking
 
-**Status:** manuscript under review.
+**Publication:** IEEE Transactions on Intelligent Transportation Systems (T-ITS), 2026.
 
 PB-MOT++ extends the pose-aware tracking line toward trajectory-centric offline optimization. Instead of repeatedly operating on frame-wise detections, it optimizes trajectories through boundary recovery, topology repair, gap completion, and kinematic refinement. This direction is intended to improve long-range trajectory consistency with limited computational overhead.
 
-**Links:** [Manuscript Record](/publication/2025-10-20-pb-mot-plus-plus) · [Video Demo](https://github.com/bopang2001/bopang2001.github.io/releases/download/videos-1/pb-motpp.mp4) · [KITTI Benchmark](https://www.cvlibs.net/datasets/kitti/eval_tracking_detail.php?result=c84c4a1ca8d9548e0647af9aeba0c276b805144a)
+**Links:** [Publication](/publication/2025-10-20-pb-mot-plus-plus) · [Paper](https://ieeexplore.ieee.org/document/11746151) · [DOI](https://doi.org/10.1109/TITS.2026.3742450) · [Video Demo](https://github.com/bopang2001/bopang2001.github.io/releases/download/videos-1/pb-motpp.mp4) · [KITTI Benchmark](https://www.cvlibs.net/datasets/kitti/eval_tracking_detail.php?result=c84c4a1ca8d9548e0647af9aeba0c276b805144a)
 
 Video Demonstrations
 ======

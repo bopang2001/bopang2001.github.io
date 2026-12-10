@@ -20,11 +20,13 @@ author_profile: true
 {% endfor %}
 </ol>
 
+{% assign manuscripts = site.publications | where: "status_group", "manuscript" | sort: "publication_order" %}
+{% if manuscripts.size > 0 %}
 <h2>Manuscripts</h2>
 
 <ol class="bibliography manuscript-list">
-{% assign manuscripts = site.publications | where: "status_group", "manuscript" | sort: "publication_order" %}
 {% for post in manuscripts %}
   {% include publication-card.html post=post %}
 {% endfor %}
 </ol>
+{% endif %}

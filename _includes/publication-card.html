@@ -40,12 +40,13 @@
       {% if post.category == "manuscripts" %}
         {{ post.status | default: post.venue }}
       {% else %}
-        <em>{{ post.venue }}</em>{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}
+        {% if post.publication_year %}<em>{{ post.venue }}, {{ post.publication_year }}.</em>{% else %}<em>{{ post.venue }}</em>{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}{% endif %}
       {% endif %}
     </span>
     <span class="links">
       [<a class="publication-abstract-link" href="#{{ abstract_id }}" aria-expanded="false">Abs</a>]
       {% if post.paperurl %}[<a href="{{ post.paperurl }}">Paper</a>]{% endif %}
+      {% if post.doiurl %}[<a href="{{ post.doiurl }}">DOI</a>]{% endif %}
       {% if post.projecturl and post.projecturl != post.paperurl %}[<a href="{{ post.projecturl }}">Project Page</a>]{% endif %}
       {% if video_url %}[<a href="{{ video_url }}">Video Demo</a>]{% endif %}
       {% if post.kittiurl %}[<a href="{{ post.kittiurl }}">Benchmark</a>]{% endif %}
