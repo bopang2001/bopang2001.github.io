@@ -8,11 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in Control Science and Engineering at Zhejiang University. My research lies at the intersection of 3D perception, robot localization, and autonomous navigation.
+I am a Ph.D. candidate in Control Science and Engineering at Zhejiang University. My research interests lie at the intersection of robotics, embodied intelligence, and machine learning.
 
-My work focuses on LiDAR place recognition and sparse-map localization, 3D multi-object tracking, and trajectory-level perception for autonomous systems. I am also exploring sign-aware map-light navigation, where robots use environmental signs, semantic landmarks, and human-readable cues for route understanding and progress verification.
-
-I am open to visiting research opportunities and long-term collaborations in robotics, autonomous driving, and embodied navigation.
+My research spans 3D perception, spatial and physical understanding, and robotic manipulation. I am particularly interested in how robots acquire, refine, and utilize knowledge of the physical world through perception and interaction, enabling adaptive and intelligent behavior.
 
 <div class="homepage-contact">
   <strong>Contact:</strong>
@@ -84,11 +82,10 @@ Research Highlights
 Research Interests
 ======
 
-- 3D perception for autonomous systems
-- LiDAR place recognition, loop closure, and sparse-map localization
-- Sign-aware map-light navigation with semantic landmarks
-- 3D multi-object tracking and trajectory-level perception
-- Robotics and machine learning
+- 3D Perception and Spatial Intelligence
+- Interactive Perception and Physical Understanding
+- Robot Learning and Manipulation
+- Embodied Intelligence
 
 Publications
 ======

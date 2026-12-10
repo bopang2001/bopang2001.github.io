@@ -5,7 +5,7 @@
     "email": "boaltria@gmail.com",
     "phone": "",
     "website": "https://bopang2001.github.io",
-    "summary": "Ph.D. candidate at Zhejiang University working on 3D perception and autonomous navigation, with interests in LiDAR place recognition, 3D multi-object tracking, and sign-aware map-light navigation.",
+    "summary": "I am a Ph.D. candidate in Control Science and Engineering at Zhejiang University. My research interests lie at the intersection of robotics, embodied intelligence, and machine learning. My research spans 3D perception, spatial and physical understanding, and robotic manipulation. I am particularly interested in how robots acquire, refine, and utilize knowledge of the physical world through perception and interaction, enabling adaptive and intelligent behavior.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -78,13 +78,10 @@
     {
       "name": "Research Areas",
       "keywords": [
-        "3D perception",
-        "LiDAR place recognition",
-        "Sparse-map retrieval",
-        "Loop closure detection",
-        "3D multi-object tracking",
-        "Autonomous navigation",
-        "Map-light robot navigation"
+        "3D Perception and Spatial Intelligence",
+        "Interactive Perception and Physical Understanding",
+        "Robot Learning and Manipulation",
+        "Embodied Intelligence"
       ]
     },
     {
